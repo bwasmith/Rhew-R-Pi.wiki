@@ -1,8 +1,8 @@
-~All From Adafruit.com~  
+~From Adafruit.com~  
 
 [[https://github.com/bwasmith/Rhew-R-Pi/blob/master/environmental_sensors/DHT22.jpg]]
 
-The [DHT22](https://www.adafruit.com/product/385) is a very common temperature and humidity sensor. It is the nicer version a [DHT11](https://www.adafruit.com/products/386)
+The [DHT22](https://www.adafruit.com/product/385) is a very common temperature and humidity sensor. It is the more accurate version the [DHT11](https://www.adafruit.com/products/386).
 
 **TECHNICAL DETAILS** 
 - Low cost
