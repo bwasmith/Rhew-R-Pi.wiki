@@ -1,9 +1,11 @@
 _Wiki for Rhewlab Environmental Sensing Project_  
 
-Steps for Recreation:  
+####Set up 
 1. [Setting up Raspberry Pi](https://github.com/bwasmith/Rhew-R-Pi/wiki/Setting-up-Raspberry-Pi)  
 2. [Getting started with GPIO](https://github.com/bwasmith/Rhew-R-Pi/wiki/Getting-started-with-GPIO)
 
+Environmental Sensors
+- [DHT22 Temperature and Humidity](https://github.com/bwasmith/Rhew-R-Pi/wiki/DHT22-temp-and-hum)
  
 
 Reference pages for specific sensors at the end
