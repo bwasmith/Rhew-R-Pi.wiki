@@ -11,7 +11,7 @@ _Notes before the introduction and activity:_
 - Prior Python abilitiy is not necessary! Do not be afraid! Python is fun for the whole family.
 
 ###Raspberry Pi Documentation
-Here is [Raspberry Pi's introduction to GPIO.](https://www.raspberrypi.org/documentation/usage/gpio/README.md) 
+[Raspberry Pi's introduction to GPIO.](https://www.raspberrypi.org/documentation/usage/gpio/README.md) 
 
 This guide will walk you through the pins on your Pi and what they are good for. 
 
