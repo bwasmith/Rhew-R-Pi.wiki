@@ -1,4 +1,4 @@
-~~All From Adafruit.com~~  
+~All From Adafruit.com~  
 
 [[https://github.com/bwasmith/Rhew-R-Pi/blob/master/environmental_sensors/DHT22.jpg]]
 
