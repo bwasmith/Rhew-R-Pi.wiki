@@ -1,6 +1,6 @@
 _Wiki for Rhewlab Environmental Sensing Project_  
 
-Steps for Recreation:
+Steps for Recreation:  
 1. [Setting up Raspberry Pi](https://github.com/bwasmith/Rhew-R-Pi/wiki/Setting-up-Raspberry-Pi)
 2. 
  
