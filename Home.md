@@ -1,5 +1,5 @@
 #Environmental Sensor DataLogging using Raspberry Pi
-By Brendan Smith and Dr. Julian Deventer  
+Brendan Smith and Dr. Julian Deventer  
 Under Dr. Robert Rhew's Atmospheric Biogeochemistry lab at UC Berkeley    
 
 _Please note:_  
@@ -16,22 +16,24 @@ Much of the information provided was not created, it is merely a helpful aggrega
 Raspberry Pi code is written as Python scripts. 
 
 
-##Directories
+##Sections
 - Setting up the Raspberry Pi
 - Getting started with GPIO
-- Connecting Arduino to Rasp-Pi
-- Connecting ADC to Rasp-Pi
-- Environmental Sensors
-- Storing data
+- Temperature and Humidity Sensing
+- Data Logging in Python 
+- ADC with Rasp-Pi
 - RhewLab project
 
-##Main Supplies
-####Hardware
+##Main Supplies  
+####Hardware  
 - Raspberry Pi 3
-- Adafruit [ADS1115 16-bit ADC](https://www.adafruit.com/product/1085)
-####Battery
-- EC Technology 22400mAh Power Bank
-####Sensors
+- Adafruit Breakout: [ADS1115 16-bit ADC](https://www.adafruit.com/product/1085)
+- Adafruit Breakout: [DS1307 Real Time Clock](https://www.adafruit.com/products/264)
+
+####Battery  
+- EC Technology 22400mAh Power Bank  
+
+####Sensors  
 - Kipp and Zonen [PAR Quantum Sensor](http://www.kippzonen.com/Product/184/PQS-1-PAR-Quantum-Sensor)
-- [DHT22 Temperature and Humidity](https://www.adafruit.com/product/385)
+- Adafruit Breakout: [SHT31-D Temperature and Humidity](https://www.adafruit.com/products/2857)
 - Decagon [EC-5 Soil Moisture](https://www.decagon.com/en/soils/volumetric-water-content-sensors/ec-5-lowest-cost-vwc/)
