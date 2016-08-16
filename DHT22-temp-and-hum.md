@@ -19,6 +19,6 @@ The [DHT22](https://www.adafruit.com/product/385) is a very common temperature a
 
 [Wiring with Raspberry Pi](https://learn.adafruit.com/dht-humidity-sensing-on-raspberry-pi-with-gdocs-logging/wiring)
 
-Also sold as a [wired version](https://www.adafruit.com/product/393)(instead of a breadboard version).
+Also sold as a [wired version](https://www.adafruit.com/product/393) (rather than a breadboard version).
 
 
