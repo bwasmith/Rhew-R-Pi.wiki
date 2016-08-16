@@ -3,7 +3,8 @@ At this point, our Pi looks like every other computer we have used.
 The fun and beauty of a Raspberry Pi comes with its ability to easily interface with the real world. This is called physical computing, taking physical actions from our environment and producing a response we can see. 
 
 ##Overview
-This section is meant to get your hands on the physical computing aspect of a Raspberry Pi. The Raspberry Pi documentation covers the basic introduction and a sample project will give you practice making connections yourself.   
+This section is meant to get your hands on the physical computing aspect of a Raspberry Pi. The Raspberry Pi documentation covers basic introduction and a sample project will give you practice making connections yourself.
+   
 In addition, this section gives a great introduction to the Python scripts which are crucial to making the Pi a versatile computing device.
 
 _Notes before the introduction and activity:_
