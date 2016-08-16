@@ -19,9 +19,10 @@ Raspberry Pi code is written as Python scripts.
 ##Sections
 - Setting up the Raspberry Pi
 - Getting started with GPIO
-- Temperature and Humidity Sensing
+- Temperature and Humidity Sensing over I2C
 - Data Logging in Python 
 - ADC with Rasp-Pi
+- Environmental Sensors
 - RhewLab project
 
 ##Main Supplies  
