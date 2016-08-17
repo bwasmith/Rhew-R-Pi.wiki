@@ -6,4 +6,5 @@ _Wiki for Rhewlab Environmental Sensing Project_
 
 ####Environmental Sensors
 - [DHT22 Temperature and Humidity](https://github.com/bwasmith/Rhew-R-Pi/wiki/DHT22-Temperature-and-Humidity)
- 
+- [Kipp and Zonen PAR Quantum Sensor](https://github.com/bwasmith/Rhew-R-Pi/wiki/Kipp-and-Zonen-PAR-Quantum-Sensor)
+
