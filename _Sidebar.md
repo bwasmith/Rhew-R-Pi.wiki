@@ -1,5 +1,7 @@
 _Wiki for Rhewlab Environmental Sensing Project_  
 
+[Home](https://github.com/bwasmith/Rhew-R-Pi/wiki)
+
 ####Set up 
 1. [Setting up Raspberry Pi](https://github.com/bwasmith/Rhew-R-Pi/wiki/Setting-up-Raspberry-Pi)  
 2. [Getting started with GPIO](https://github.com/bwasmith/Rhew-R-Pi/wiki/Getting-started-with-GPIO)
