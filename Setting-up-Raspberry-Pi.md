@@ -21,7 +21,7 @@ You can purchase a SD card with Noobs installed, or you can follow [these instru
 After, insert the SD card to the bottom of the Raspberry Pi, connect HDMI, a mouse, and a keyboard, then power it on. 
 
 You should see:   
-<img src=https://github.com/bwasmith/Rhew-R-Pi/blob/master/setting_up_raspberry_pi/sample_noobs.png width=500; height=370>
+<img src=https://github.com/bwasmith/Rhew-R-Pi/blob/master/1_setting_up_raspberry_pi/sample_noobs.png width=500; height=370>
 
 
 Continue through the Noobs application and your Raspberry Pi should be up and running.
@@ -68,7 +68,7 @@ You will need an IP address, a subnet mask, a router/gateway, a DNS server, and 
 
 Here is an example:  
 
-<img src=https://github.com/bwasmith/Rhew-R-Pi/blob/master/setting_up_raspberry_pi/sample_ethernet_settings.png width="343" height="366">
+<img src=https://github.com/bwasmith/Rhew-R-Pi/blob/master/1_setting_up_raspberry_pi/sample_ethernet_settings.png width="343" height="366">
 
 _NOTE: If your subnet mask looks like: "255.255.255.xxx". we will need to convert to CIDR notation. Please use [this tool](http://www.subnet-calculator.com/cidr.php) and paste the CIDR notation address._
 
@@ -82,7 +82,7 @@ Open the file with:
 
 And add the following:  
 
-<img src=https://github.com/bwasmith/Rhew-R-Pi/blob/master/setting_up_raspberry_pi/annotated_wpa_supplicant.png width="500" height="271">
+<img src=https://github.com/bwasmith/Rhew-R-Pi/blob/master/1_setting_up_raspberry_pi/annotated_wpa_supplicant.png width="500" height="271">
 
 Double check your file, then "ctrl + X" to exit, "y" to save, "enter" to save.  
 
