@@ -75,7 +75,7 @@ from time import sleep
 
 Now, around the read and print functions, surround it with a while loop
 ```
-while:
+while True:
     humidity, temperature  = ...
     print "humidity: ....
 ```
@@ -89,4 +89,6 @@ And add the delay line to the end of the while loop
     sleep(DELAY_INTERVAL)
 ```
 
-Run the program and make sure that it prints out as expected. See the reference script if you are having trouble.
+Run the program and make sure that it prints out as expected. This program will run forever if you let it! Use ```CTRL-C``` to interrupt the program. 
+
+See the reference script if you are having trouble.
