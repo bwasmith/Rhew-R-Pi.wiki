@@ -28,34 +28,34 @@ Feel free to do this on your own based off of _simpletest.py_. I will walk throu
 First, we should import our Adafruit Library and have our script do a simple reading
 
 At the top:
-'''import Adafruit_DHT'''
+```import Adafruit_DHT```
 
 Then create variables for sensor:
-'''
+```
 dht_sensor = Adafruit_DHT.DHT22  
 dht_pin = 4
-'''
+```
 
 Then we can do the a simple reading from the sensor using:
 
-'''
+```
 humidity, temperature = Adafruit_DHT.read_retry(dht_sensor, dht_pin)
-'''
+```
 
 And print our results
-'''
+```
 print "Humidity: " + humidity + ", Temperature: " + temperature
-'''
+```
 
 Run the script to make sure that it works!
-'''
+```
 sudo python dht_script.py
-'''
+```
 
 Mmm, probably fix that last line with some formatting
-'''
+```
 print "Humidity: {:0.1f}%, Temperature: {:0.2f}*C".format(humidity, temperature)
-'''
+```
 
 Run it again! Pleased?
 
@@ -68,25 +68,25 @@ The mechanism we will use to delay is the Python _sleep_ function. It will delay
 
 At the top, with our other import,
 
-'''
+```
 from time import sleep
-'''
+```
 
 Now, around the read and print functions, surround it with a while loop
 
-'''
+```
 while:
     humidity, temperature  = ...
     print "humidity: ....
-'''
+```
 
 The program has no delay yet. At the top, add the variable
-'''
+```
 DELAY_INTERVAL = 5
-'''
+```
 And add the delay line to the end of the while loop
-'''
+```
     sleep(DELAY_INTERVAL)
-'''
+```
 
 Run the program and make sure that it prints out as expected. See the reference script if you are having trouble.
