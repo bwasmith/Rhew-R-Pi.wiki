@@ -8,6 +8,7 @@ _Wiki for Rhewlab Environmental Sensing Project_
 3. [Reading Temperature and Humidity with DHT](https://github.com/bwasmith/Rhew-R-Pi/wiki/Reading-Temperature-and-Humidity-with-DHT)
 4. [Adding a RTC to the Raspberry Pi](https://github.com/bwasmith/Rhew-R-Pi/wiki/Adding-a-RTC-to-Raspberry-Pi)
 5. [Datalogging with Python](https://github.com/bwasmith/Rhew-R-Pi/wiki/Datalogging-with-Python)
+6. [Connecting to ADC with Raspi](https://github.com/bwasmith/Rhew-R-Pi/wiki/Connecting-to-ADC-with-Raspi)
 
 ####Environmental Sensors
 - [DHT22 Temperature and Humidity](https://github.com/bwasmith/Rhew-R-Pi/wiki/DHT22-Temperature-and-Humidity)
