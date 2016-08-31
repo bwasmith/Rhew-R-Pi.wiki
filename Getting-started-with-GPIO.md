@@ -23,5 +23,5 @@ See [here](http://pinout.xyz/) for a great pinout diagram. I suggest you bookmar
 ##Quick Reaction Game
 [A clean and simple reaction game.](https://www.raspberrypi.org/learning/python-quick-reaction-game/)
 
-I _highly_ suggest that you do not directly copy and paste this Python code. Get used to writing small scripts like this; maintaining variables, importing necessary libraries, and implementing simple logic will come up again and again. 
+I _strongly_ suggest that you do not directly copy and paste this Python code. Get used to writing small scripts like this; maintaining variables, importing necessary libraries, and implementing simple logic will come up again and again. 
 
