@@ -39,7 +39,7 @@ Update the list of headers
 csv_headers = ['Date', 'Time','Temperature', 'Humidity', 'Potentiometer mV']
 ```
 
-Here is a python function to do the _steps_ to _millivolt_ conversion. Type this in at the bottom of your script
+Here is a python function to do the steps to millivolt conversion. Add this before the while loop. It is important that this function _declaration_ is before the function _call_. 
 ```
 def steps_to_millivolts(adc_output, volt_range, gain, num_steps):
   volts_per_step = volt_range * (1.0 / gain) * (1.0 / num_steps)
@@ -59,7 +59,7 @@ while True:
 
     #sensor2
     potentiometer_output = adc.read_adc(potentiomter_adc_pin, adc_gain)
-    millivolts = steps_to_millivolts(potentiometer_output, 4.096, adc_gain, math.pow(2, 15)
+    millivolts = steps_to_millivolts(potentiometer_output, 4.096, adc_gain, math.pow(2, 15))
     new_log.append(millivolts)
 ```
 
