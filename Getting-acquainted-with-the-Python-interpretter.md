@@ -39,3 +39,7 @@ We are now inside a Python interpretter. Anything we type will be _interpretted_
 >>> sleep(5)
 ```
 
+###Exiting
+```
+>>> exit()
+```
