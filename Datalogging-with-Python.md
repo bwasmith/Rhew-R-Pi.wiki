@@ -1,5 +1,5 @@
 ##Overview
-With a sensor and our time established, we have the groundwork necessary to start writing sensor log files. For this, we need to get the time inside a python script and then write our information to a .csv file. 
+With a sensor and the time established, we have the groundwork necessary to start writing sensor log files. For this, we need to get the time inside a python script and then write our information to a .csv file. 
 
 ##Getting the time with Python
 Our Raspberry Pi now knows the time without the internet, and we can use the python library [datetime](https://docs.python.org/2/library/datetime.html) to get the current time of the day.
@@ -41,9 +41,10 @@ cat sample_file.csv
 
 What opened the csv file for writing, created a csv file "object", and wrote two rows. 
 
-##Writing the Whole Datalogger Script
-
-Locate your ```dht_script.py``` from section 3.
+##Writing the Datalogger Script
+To write the complete datalogger, we will start with the dht script which prints at regular intervals.
+ 
+Navigate to your ```dht_script.py``` from section 3.
 
 From the terminal, make a copy of this script
 ```
@@ -51,10 +52,7 @@ cp dht_script.py datalogger.py
 ```
 
 Open it with your text editor of choice.
-
-####Already our dht results print at regular intervals. 
-
-####Next add the current time to the printout. 
+###Add the current time to the printout. 
 With the imports
 ```
 from datatime import datetime
@@ -74,7 +72,8 @@ new_log.append(temperature)
 new_log.append(humidity)
 ```
 
-####Then write these contents to a file. If the file does not exist yet, make one. Else, append to existing file
+###Write to CSV file 
+- If the file does not exist yet, make one. Else, append to existing file  
 import a check to see if a file exists
 ```
 import os.path
