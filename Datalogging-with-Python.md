@@ -4,7 +4,7 @@ With a sensor and the time established, we have the groundwork necessary to star
 ##Getting the time with Python
 Our Raspberry Pi now knows the time without the internet, and we can use the python library [datetime](https://docs.python.org/2/library/datetime.html) to get the current time of the day.
 
-If you have not already acquainted yourself with the Python interpreter, see [Getting acquainted with the Python interpreter](https://github.com/bwasmith/Rhew-R-Pi/wiki/Getting-acquainted-with-the-Python-interpretter).
+If unfamiliar with the Python interpreter, see [Getting acquainted with the Python interpreter](https://github.com/bwasmith/Rhew-R-Pi/wiki/Getting-acquainted-with-the-Python-interpretter).
 
 ```
 >>> from datetime import datetime
