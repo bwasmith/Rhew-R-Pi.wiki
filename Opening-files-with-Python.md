@@ -14,8 +14,6 @@ with open(_filename_, _open-mode_) as this\_file:
 - this\_file is a variable to interact with our file
 
 ###Sample read/write
-Here is a example you can try on in your interpretter
-
 ```
 with open("asdf.txt", "w") as sample_file:
     sample_file.write("here is a sample file \n")
@@ -33,13 +31,13 @@ Afterward we open that file, read, and print the contents.
 
 ###Open-Modes
 ####"r"
-Open file to be read
+Open file to be read.
 
 ####"w"
 Open file to only write. Regardless of whether the file exists, a new one will be created.
 
 ####"a"
-Open a file to be appeneded to. Any further writes will be appended to the end of the file. 
+Open a file to be appended to. Any further writes will be appended to the end of the file. 
 
 ####"r+"
 Opens a file to both read and write. New writes written to beginning by default. To write to end, must change "file pointer" manually. 
