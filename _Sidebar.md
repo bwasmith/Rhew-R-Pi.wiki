@@ -20,5 +20,6 @@ _Wiki for Rhewlab Environmental Sensing Project_
 ####Misc
 - [Getting acquainted with Github](https://github.com/bwasmith/Rhew-R-Pi/wiki/Getting-acquainted-with-Github)
 - [Getting acquainted with the Python interpetter](https://github.com/bwasmith/Rhew-R-Pi/wiki/Getting-acquainted-with-the-Python-Interpretter)
+- [Opening files with Python](https://github.com/bwasmith/Rhew-R-Pi/wiki/Opening-files-with-Python)
 
 
