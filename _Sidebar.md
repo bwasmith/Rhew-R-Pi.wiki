@@ -9,14 +9,11 @@ _Wiki for Rhewlab Environmental Sensing Project_
 4. [Adding a RTC to the Raspberry Pi](https://github.com/bwasmith/Rhew-R-Pi/wiki/Adding-a-RTC-to-Raspberry-Pi)
 5. [Datalogging with Python](https://github.com/bwasmith/Rhew-R-Pi/wiki/Datalogging-with-Python)
 6. [Connecting to ADC with Raspi](https://github.com/bwasmith/Rhew-R-Pi/wiki/Connecting-to-ADC-with-Raspi)
+7. [Finishing up](https://github.com/bwasmith/Rhew-R-Pi/wiki/Finishing-Up)
 
 ####Environmental Sensors
 - [DHT22 Temperature and Humidity](https://github.com/bwasmith/Rhew-R-Pi/wiki/DHT22-Temperature-and-Humidity)
 - [Kipp and Zonen PAR Quantum Sensor](https://github.com/bwasmith/Rhew-R-Pi/wiki/Kipp-and-Zonen-PAR-Quantum-Sensor)
-
-####Components
-- ds1307 Real Time Clock
-- ADS1115 16 bit Analog to Digital Converter
 
 ####Misc
 - [Getting acquainted with Github](https://github.com/bwasmith/Rhew-R-Pi/wiki/Getting-acquainted-with-Github)
