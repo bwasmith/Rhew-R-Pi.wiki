@@ -1,5 +1,3 @@
-#Connecting to ADC with Raspi
-
 To collect information from sensors, [analog](https://learn.sparkfun.com/tutorials/analog-vs-digital) measurements need to be made.
 
 The Raspberry Pi does not come with analog read capabilities by default, so an additional device is required. Here we are using Adafruit's [ADS1115 16bit ADC](https://www.adafruit.com/product/1085)
@@ -17,7 +15,8 @@ Adafruit has this excellent ~20 minute [tutorial](https://learn.adafruit.com/ras
 Now with your voltage(~10-50mV if possible) get out a multimeter and write down the voltage. Also write down the output of sampletest. Now for some unit conversion to see how accurate the ADC really is!
 
 This calculation helps turn our steps back into a voltage. 
-![voltage calculation](TODO)
+
+<img src="https://github.com/bwasmith/Rhew-R-Pi/blob/master/6_connecting_adc/volt_per_step_eqn.png" width="450">
 
 Here we use 2^15 not 2^16 steps because the full 2^16 actually covers the range -4.096 -> 4.096V, and we only use the positive half of this range. 
 
@@ -28,7 +27,7 @@ Lets add this to the ```datalogger.py```.
 import Adafruit_ADS1x15
 ```
 
-Variables for the new library
+Variables for the new sensor
 ```
 adc = Adafruit_ADS1x15.ADS1115()
 adc_gain = 16 #1-16, powers of 2. programmable gain, see datasheet for more info
