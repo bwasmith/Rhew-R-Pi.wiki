@@ -25,7 +25,7 @@ By the end, run their simpletest.py and see what the Pi can readout!
 
 Now, lets write our own script that runs continually; it will print out the temperature and humidity every X seconds. 
 
-Please feel free to do this on your own based off of ```simpletest.py```. Though, I will walk through the basics again and then set up the delayed intervals. 
+Please feel free to do this on your own based off of ```simpletest.py```([here](https://github.com/adafruit/Adafruit_Python_DHT/blob/master/examples/simpletest.py)). Though, I will walk through the basics again and then set up the delayed intervals. 
 
 ###Simple Reading
 
