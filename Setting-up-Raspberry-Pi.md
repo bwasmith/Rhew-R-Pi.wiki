@@ -1,4 +1,4 @@
-Great, now you have a Raspberry Pi. Lets get it going... 
+Great, now you have a Raspberry Pi. Lets get it going.
 
 <img src="https://cdn2.peterdavehello.org/wp-content/uploads/2016/02/Raspberry-Pi-3-Model-B-Diagram-from-RS.png" height="475" width="660"><sup>[1]</sup>
 ##General Notes
