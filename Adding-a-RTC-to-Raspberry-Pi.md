@@ -7,32 +7,39 @@ Because we wish to start up the datalogger out in the field, it is necessary to 
 
 This chip will communicate with our Raspberry Pi via a communication protocol called I2C (_"i squared c"_). 
 
-###Setting up I2C
+##Background on I2C
+I2C, or inter-integrated chip communication, is a protocol to allow communication between different chips. Falls under the master-slave model, where one chip is the centralized hub and there are several slaves providing information. Our Raspberry Pi with various helper chips follows this models.
 
-(TODO background on I2C)
+I2C is often visualized as 
 
-Please follow [these instructions](https://learn.adafruit.com/adafruits-raspberry-pi-lesson-4-gpio-setup/configuring-i2c) to set up the Pi for I2C.
+![i2c communication](http://www.totalphase.com/support/article_attachments/200093557/i2c-diagram.png)
 
-Though beyond the scope of this project, please see [Quick2wire's I2C explanation](http://quick2wire.com/wp-content/uploads/2012/05/image00.png) for a concise introduction to the protocol. 
+The SCL, or clock signal, keeps chips synchronized. The SDA, or data signal, will pass information.
 
-###Connecting the RTC
+Each chip attached to these lines will be given an address, and as many as 128 different chips can be attached. 
+
+Though beyond the scope of this project, please see [Quick2wire's I2C explanation](http://quick2wire.com/articles/i2c-and-spi/) for a further introduction to the protocol.
+
+##Setting up I2C
+
+Please follow [these instructions](https://learn.adafruit.com/adafruits-raspberry-pi-lesson-4-gpio-setup/configuring-i2c) to set up I2C on the Pi.
+
+##Connecting the RTC
 
 With I2C configured for our Pi, we connect the RTC. Refer to Adafruit's [wiring instructions](https://learn.adafruit.com/adding-a-real-time-clock-to-raspberry-pi/wiring-the-rtc).
 
 As of August 2016, DO NOT follow Adafruit instructions to "Set RTC Time". Instead, please refer to AB Electronics' [RTC Pi on a Raspberry Pi Raspbian Jessie](https://www.abelectronics.co.uk/kb/article/30/rtc-pi-on-a-raspberry-pi-raspbian-jessie). 
 
-###Testing the RTC
+##Testing the RTC
 
-(TODO needs to be better prefaced. This is simple, but takes up the same length as the rest)
+Next, we need to test that your RTC works correctly.
 
-After this is said and done, you should be able to test to see that your RTC works correctly.
+Simply disconnect from the internet, reboot the pi, and then see if the time was set.
 
-Disconnect from the internet, reboot the pi, and then see if the time was set.
-
-If your Pi connects to the internet automatically, run 
+####If your Pi connects to the internet automatically
 ```
 sudo nano /etc/wpa_supplicant/wpa_supplicant.conf
 ```
-To change the name of your wifi temporarily so it does not automatically connect. 
+Temporarily change the name of your wifi so it does not automatically connect. 
 
 If the time shows up correctly without the internet, you have successfully added the RTC!
