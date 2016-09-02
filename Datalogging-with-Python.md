@@ -77,6 +77,7 @@ new_log.append(humidity)
 
 ###Write to CSV file 
 - If the file does not exist yet, make one. Else, append to existing file  
+
 import a check to see if a file exists
 ```
 import os.path
