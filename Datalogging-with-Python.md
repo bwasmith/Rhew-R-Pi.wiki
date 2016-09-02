@@ -1,8 +1,8 @@
 ##Overview
-With a sensor and the time established, we have the groundwork necessary to start writing sensor log files. For this, we need to get the time inside a python script and then write our information to a .csv file. 
+With a sensor and the time established, we have the groundwork necessary to start writing to sensor log files. For this, we need to get the time inside a python script and then write our information to a .csv file. 
 
 ##Getting the time with Python
-Our Raspberry Pi now knows the time without the internet, and we can use the python library [datetime](https://docs.python.org/2/library/datetime.html) to get the current time of the day.
+Now, our Raspberry Pi knows the time without the internet, and we can use the python library [datetime](https://docs.python.org/2/library/datetime.html) to get the current time of the day.
 
 If unfamiliar with the Python interpreter, see [Getting acquainted with the Python interpreter](https://github.com/bwasmith/Rhew-R-Pi/wiki/Getting-acquainted-with-the-Python-interpretter).
 
@@ -12,15 +12,18 @@ If unfamiliar with the Python interpreter, see [Getting acquainted with the Pyth
 ~ ~ ~
 >>> datetime.now().date()
 ~ ~ ~
+>>> datetime.now().date().year
+~ ~ ~
 >>> datetime.now().strftime("%Y_%m_%d")
 ~ ~ ~
 ```
 
 Datetime will pull the local date from the computer, and store it as a "python object". From there, the various date fields (i.e. month, day of the week) can be accessed. 
 
-_Strftime_ is short for "string format time" and is very commonly used amongst programming languages. It is not important to learn specific syntax, but Google, Stack Overflow, or the [documentation](https://docs.python.org/2/library/datetime.html#strftime-strptime-behavior) will be very helpful to find a particular format. 
+_Strftime_ is short for "string format time" and is very commonly used amongst programming languages. It is not important to learn syntax, but Google, Stack Overflow, and the [documentation](https://docs.python.org/2/library/datetime.html#strftime-strptime-behavior) will be very helpful to find a particular format. 
 
 ##Python CSV Library
+
 If unfamiliar, please see [Opening files in Python](https://github.com/bwasmith/Rhew-R-Pi/wiki/Opening-files-with-Python).
 
 [Python CSV Library](https://docs.python.org/2/library/csv.html) is very helpful for easily reading and writing to csv files. 
@@ -63,7 +66,7 @@ now = datetime.now()
 date_string = now.date().strftime("%Y_%m_%d")
 time_string = now.time().strftime("%H:%M:%S")
 ```
-Instead of printing
+Instead of printing, create a list
 ```
 new_log = []
 new_log.append(date_string)
