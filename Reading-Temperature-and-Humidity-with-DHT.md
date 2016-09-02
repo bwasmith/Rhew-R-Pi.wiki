@@ -97,4 +97,4 @@ And add the delay line to the end of the while loop
 
 Run the program and make sure that it prints out as expected. This program will run forever if you let it! Use ```CTRL-C``` to interrupt the program. 
 
-See the reference script if you are having trouble.
+See the [reference script](https://github.com/bwasmith/Rhew-R-Pi/blob/master/3_reading_temperature_humidity_dht/dht_script.py) if you are having trouble.
