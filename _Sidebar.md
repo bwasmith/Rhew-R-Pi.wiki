@@ -12,10 +12,10 @@ _Wiki for Rhewlab Environmental Sensing Project_
 7. [Finishing up](https://github.com/bwasmith/Rhew-R-Pi/wiki/Finishing-Up)
 
 ####Environmental Sensors
-#####Digital
+_Digital_  
 - [DHT22 Temperature and Humidity](https://github.com/bwasmith/Rhew-R-Pi/wiki/DHT22-Temperature-and-Humidity)
 
-#####Analog  
+_Analog_  
 - [Kipp and Zonen PAR Quantum Sensor](https://github.com/bwasmith/Rhew-R-Pi/wiki/Kipp-and-Zonen-PAR-Quantum-Sensor)
 
 ####Misc
