@@ -66,7 +66,7 @@ now = datetime.now()
 date_string = now.date().strftime("%Y_%m_%d")
 time_string = now.time().strftime("%H:%M:%S")
 ```
-Instead of printing, create a list
+Instead of printing, create a data list
 ```
 new_log = []
 new_log.append(date_string)
