@@ -1,4 +1,4 @@
-# Running the completed Raspberry pi
+# Getting relevant files from github to Raspberry pi
 
 Note: you have already completed the chapters (3, 4, 6) on DHT to install the following libraries on your raspberry pi:
     Adafruit DHT
