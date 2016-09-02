@@ -16,6 +16,11 @@ which will be on your home directory /home/pi
 
 Now you have a folder with all the raspberry pi files.  
 
+2. Type the following in
+     vim final_datalogger.py 
+     sudo python final_datalogger
+ 
+Now datalogging : it puts them into the pi/Documents/env_datalogs
 
 1. make sure wires connected to correct GPIO pins on Raspberry pi, as well as to breadboard 
 2. On the Raspberry pi, go to directory that was pulled from github
