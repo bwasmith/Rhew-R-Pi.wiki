@@ -18,7 +18,7 @@ _Digital_
 _Analog_  
 - [Kipp and Zonen PAR Quantum Sensor](https://github.com/bwasmith/Rhew-R-Pi/wiki/Kipp-and-Zonen-PAR-Quantum-Sensor)
 
-####Misc
+####Misc Introductions
 - [Getting acquainted with Github](https://github.com/bwasmith/Rhew-R-Pi/wiki/Getting-acquainted-with-Github)
 - [Getting acquainted with the Python interpetter](https://github.com/bwasmith/Rhew-R-Pi/wiki/Getting-acquainted-with-the-Python-Interpretter)
 - [Opening files with Python](https://github.com/bwasmith/Rhew-R-Pi/wiki/Opening-files-with-Python)
