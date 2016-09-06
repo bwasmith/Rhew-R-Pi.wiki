@@ -18,15 +18,7 @@ Much of the information provided was not created, it is merely a helpful aggrega
 
 Raspberry Pi code is written as Python scripts. 
 
-##Directories
-1. [Setting up the Raspberry Pi](https://github.com/bwasmith/Rhew-R-Pi/wiki/Setting-up-Raspberry-Pi)
-2. [Getting started with GPIO](https://github.com/bwasmith/Rhew-R-Pi/wiki/Getting-started-with-GPIO)
-3. Temperature and Humidity Sensing over I2C
-4. Data Logging in Python
-5. ADC with Rasp-pi
-6. RhewLab Project
- 
-##Main Supplies  
+##Supplies  
 ####Hardware  
 - Raspberry Pi 3
 - Adafruit Breakout: [ADS1115 16-bit ADC](https://www.adafruit.com/product/1085)
