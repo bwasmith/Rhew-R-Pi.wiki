@@ -37,13 +37,13 @@ At the top:
 Then variables for the sensor:
 ```
 dht_sensor = Adafruit_DHT.DHT22  
-dht_pin = 4
+DHT_PIN = 4
 ```
 
 Then a simple reading from the sensor using:
 
 ```
-humidity, temperature = Adafruit_DHT.read_retry(dht_sensor, dht_pin)
+humidity, temperature = Adafruit_DHT.read_retry(dht_sensor, DHT_PIN)
 ```
 
 And print our results
@@ -65,9 +65,9 @@ Run it again! Pleased?
 
 ###Adding a Timing Element
 
-We have essentially just recreated ```simpletest.py```, and we want to repeat this reading over time automatically.
+We have essentially just recreated ```simpletest.py```([here](https://github.com/adafruit/Adafruit_Python_DHT/blob/master/examples/simpletest.py), and we want to repeat this reading over time automatically.
 
-For this please be familiar with Python [while loops](http://www.tutorialspoint.com/python/python_while_loop.htm). **TODO**:is this satisfactory to just assume? maybe add a misc wiki page for intro to while loops?
+For this please be familiar with Python [while loops](http://www.tutorialspoint.com/python/python_while_loop.htm).
 
 We will read from the sensor, print our results, and delay for X seconds. Then repeat, repeat, repeat. 
 
@@ -97,4 +97,4 @@ And add the delay line to the end of the while loop
 
 Run the program and make sure that it prints out as expected. This program will run forever if you let it! Use ```CTRL-C``` to interrupt the program. 
 
-See the [reference script](https://github.com/bwasmith/Rhew-R-Pi/blob/master/3_reading_temperature_humidity_dht/dht_script.py) if you are having trouble.
+See the [reference](https://github.com/bwasmith/Rhew-R-Pi/blob/master/3_reading_temperature_humidity_dht/dht_script.py)```dht_script.py``` if you are having trouble.
