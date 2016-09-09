@@ -1,8 +1,9 @@
 To collect information from sensors, [analog](https://learn.sparkfun.com/tutorials/analog-vs-digital) measurements need to be made.
 
-The Raspberry Pi does not come with analog read capabilities by default, so an additional device is required. Here we are using Adafruit's [ADS1115 16bit ADC](https://www.adafruit.com/product/1085)
+##Overview
+The Raspberry Pi does not come with analog read capabilities by default, so an additional device is required. In this section we connect Adafruit's [ADS1115 16bit ADC](https://www.adafruit.com/product/1085) to make analog measurements.
 
-The idea is that the Raspberry Pi can use it's pins to communicate with other devices. So when there is something the Pi cannot do, an additional device can perform it. Then we just need to establish communication.
+The Raspberry Pi can use it's pins to communicate with other devices. So when there is something the Pi cannot do, an additional device can perform it. Then we just need to establish communication.
 
 Like the RTC, the ADS1115 and Raspberry Pi will communicate via the I2C(inter-integrated circuit) protocol.
 
@@ -30,8 +31,8 @@ import Adafruit_ADS1x15
 Variables for the new sensor
 ```
 adc = Adafruit_ADS1x15.ADS1115()
-adc_gain = 16 #1-16, powers of 2. programmable gain, see datasheet for more info
-potentiometer_adc_pin = 3
+ADC_GAIN = 16 #1->16, powers of 2. programmable gain, see datasheet for more info
+POTENTIOMETER_ADC_PIN = 3
 ```
 
 Update the list of headers
@@ -58,9 +59,9 @@ while True:
     ...
 
     #sensor2
-    potentiometer_output = adc.read_adc(potentiomter_adc_pin, adc_gain)
-    millivolts = steps_to_millivolts(potentiometer_output, 4.096, adc_gain, math.pow(2, 15))
-    new_log.append(millivolts)
+    potentiometer_output = adc.read_adc(POTENTIOMETER_ADC_PIN, ADC_GAIN)
+    potentiometer_millivolts = steps_to_millivolts(potentiometer_output, 4.096, ADC_GAIN, math.pow(2, 15))
+    new_log.append(potentiometer_millivolts)
 ```
 
 Let it run!
@@ -71,3 +72,6 @@ Many of the environmental sensors create an "analog signal", or small voltage, t
 Under the "Environmental Sensors" section of the wiki, there is a list of analog sensors. For each sensor, there should be a sensor overview and connection instructions.
 
 The [Kipp and Zonen's PAR sensor](https://github.com/bwasmith/Rhew-R-Pi/wiki/Kipp-and-Zonen-PAR-Quantum-Sensor) makes for a great example!
+
+##From Here
+The logger is pretty much complete. We have 2 sensors connected, and we are writing logs with timestamps. From here, there is some formatting cleanup and small changes to get our logger field-ready..
