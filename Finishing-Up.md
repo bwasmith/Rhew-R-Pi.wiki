@@ -53,4 +53,10 @@ This information came from [Pyformat](https://pyformat.info/), more specifically
 I have decided to reduce temperature and humidity to 1 decimal point, and my potentiometer voltage to 6 decimal points .
 
 ##Automatic startup on Boot
-TODO 
+
+When we deploy out in the field, we want our datalogger to begin automatically when we add power. Auto-starting a script is a pretty common feature, so Raspberry Pi thankfully gives us this [rc.local tutorial](https://www.raspberrypi.org/documentation/linux/usage/rc-local.md) to get us started. 
+
+Please read the instructions carefully! Particularly parts about ```script.py &``` and how to reference "absolute" filenames.
+
+##Other things to consider
+- Maybe add a shutdown button to safely unplug the Pi while the script is running. 
