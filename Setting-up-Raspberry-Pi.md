@@ -1,10 +1,11 @@
+<img src="https://cdn2.peterdavehello.org/wp-content/uploads/2016/02/Raspberry-Pi-3-Model-B-Diagram-from-RS.png" height="475" width="660"><sup>[1]</sup>
+
 ##Overview
 
 Great, now you have a Raspberry Pi. Lets get it going.
 
 Getting a Pi out of the box unfortunately does not quite give you a working computer. Here we will go over basic setup of the Operating System, connecting to Internet, and getting the Pi in working state. 
 
-<img src="https://cdn2.peterdavehello.org/wp-content/uploads/2016/02/Raspberry-Pi-3-Model-B-Diagram-from-RS.png" height="475" width="660"><sup>[1]</sup>
 ##General Notes
 A case on the Pi will prevent the bottom, metal pins from resting on a conductive surface.
 
