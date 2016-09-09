@@ -138,3 +138,5 @@ sudo python datalogger.py
 
 When you run the program, it will print out our result and add the logs to a file!
 
+##From Here
+We now are adding logs with the correct time stamp and one sensor's measurement. Now we just need to add a few more environmental sensors to have our complete logger..
