@@ -1,4 +1,8 @@
+##Overview
+
 Great, now you have a Raspberry Pi. Lets get it going.
+
+Getting a Pi out of the box unfortunately does not quite give you a working computer. Here we will go over basic setup of the Operating System, connecting to Internet, and getting the Pi in working state. 
 
 <img src="https://cdn2.peterdavehello.org/wp-content/uploads/2016/02/Raspberry-Pi-3-Model-B-Diagram-from-RS.png" height="475" width="660"><sup>[1]</sup>
 ##General Notes
@@ -87,6 +91,9 @@ Double check your file, then "ctrl + X" to exit, "y" to save, "enter" to save.
 Restart your Pi to reload network changes.
 
 ##Once Connected to the Internet
+
+"apt-get" is a helpful installer for a linux machine. We should update the current applications before proceeding. Note that this process may take ~15 minutes. Also, it has frozen before, and I needed to ```CTRL-Z``` to exit. Then I rebooted and started again. 
+
 Run 
 
     sudo apt-get update
