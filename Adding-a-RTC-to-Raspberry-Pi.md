@@ -3,7 +3,7 @@ A RTC, or "Real Time Clock", will be used to keep track of time for our datalogg
 ##Overview
 When a Raspberry Pi turns on, it asks the internet what the local time is. If there is no internet connection, it will fall back to a default time. 
 
-Because we wish to start up the datalogger out in the field, it is necessary to keep a module responsible for tracking time. We will use Adafruit's breakout board for the [DS1307](https://www.adafruit.com/product/264). It works just as the clock in your watch does. 
+Because we wish to start up the datalogger out in the field, it is necessary to keep a module responsible for tracking time. So, we will add Adafruit's breakout board for the [DS1307](https://www.adafruit.com/product/264) to our project. It works just as the clock in your watch does. 
 
 This chip will communicate with our Raspberry Pi via a communication protocol called I2C (_"i squared c"_). 
 
@@ -43,3 +43,6 @@ sudo nano /etc/wpa_supplicant/wpa_supplicant.conf
 Temporarily change the name of your wifi so it does not automatically connect. 
 
 If the time shows up correctly without the internet, you have successfully added the RTC!
+
+##From here
+With the time and a sensor connected, we are ready to start saving our readouts to log files! The Pi is becoming a datalogger...
