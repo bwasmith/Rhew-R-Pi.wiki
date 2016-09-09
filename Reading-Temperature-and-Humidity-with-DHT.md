@@ -1,4 +1,10 @@
-We have used the pins for the Pi! But, thus far we can only read simple inputs from buttons. Next, we will add our first environmental sensor to the project. 
+We have used the pins for the Pi! But, thus far we can only read simple inputs from buttons. 
+
+##Overview 
+Next we add our first environmental sensor to the project.
+
+The DHT22 is a digital temperature and humidity sensor that will communicate with our Raspberry Pi. We will print its readout and will write a Python script that reads the DHT every 5 seconds. 
+ 
 ##The DHT22
 The DHT22 is a simple, inexpensive Temperature and Humidity sensor. For more details, please see our [DHT wiki page](https://github.com/bwasmith/Rhew-R-Pi/wiki/DHT22-Temperature-and-Humidity).
 
@@ -97,4 +103,4 @@ And add the delay line to the end of the while loop
 
 Run the program and make sure that it prints out as expected. This program will run forever if you let it! Use ```CTRL-C``` to interrupt the program. 
 
-See the [reference](https://github.com/bwasmith/Rhew-R-Pi/blob/master/3_reading_temperature_humidity_dht/dht_script.py)```dht_script.py``` if you are having trouble.
+See the [reference](https://github.com/bwasmith/Rhew-R-Pi/blob/master/3_reading_temperature_humidity_dht/dht_script.py) ```dht_script.py``` if you are having trouble.
