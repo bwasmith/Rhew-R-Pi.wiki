@@ -28,13 +28,15 @@ If unfamiliar, please see [Opening files in Python](https://github.com/bwasmith/
 
 [Python CSV Library](https://docs.python.org/2/library/csv.html) is very helpful for easily reading and writing to csv files. 
 
+Into a python interpretter:
 ```
-with open("sample_file.csv", "w") as sample_file:
-    csv_sample_file = csv.writer(sample_file)
-    csv_sample_file.writerow(["the", "first", "row"])
+>>> with open("sample_file.csv", "w") as sample_file:
+...    csv_sample_file = csv.writer(sample_file)
+...    csv_sample_file.writerow(["the", "first", "row"])
+...    second_row = ["the", "second", "row"])
+...    csv_sample_file.writerow(second_row)
 
-    second_row = ["the", "second", "row"])
-    csv_sample_file.writerow(second_row)
+>>>
 ```
 
 Exit Python and enter into the terminal
@@ -42,14 +44,14 @@ Exit Python and enter into the terminal
 cat sample_file.csv
 ```
 
-What opened the csv file for writing, created a csv file "object", and wrote two rows. 
+We opened the csv file for writing, created a csv file "object", and wrote two rows. 
 
 ##Writing the Datalogger Script
 To write the complete datalogger, we will start with the dht script which prints at regular intervals.
  
-Navigate to your ```dht_script.py``` from section 3.
+Navigate to your ```dht_script.py``` from section 3 ([this file](https://github.com/bwasmith/Rhew-R-Pi/blob/master/3_reading_temperature_humidity_dht/dht_script.py)).
 
-From the terminal, make a copy of this script
+Make a copy of this script. Either on your own, or in a terminal:
 ```
 cp dht_script.py datalogger.py
 ```
@@ -87,15 +89,15 @@ generate the file name and path(i.e. file location)
 
 ```
 #data directory path
-data_path = '/home/pi/Documents/env_datalogs'
+DATA_PATH = '/home/pi/Documents/env_datalogs'
 #data file name
-data_name = 'dht_logs'
+DATA_NAME = 'dht_logs'
 #todays date
 now = datetime.now()
 date_string = now.date().strftime("%Y_%m_%d")
 
 #create total file path (with date)
-file_name = data_path + '/' + date_string + '_' + data_name
+file_name = DATA_PATH + '/' + date_string + '_' + DATA_NAME
 ```
 
 If a file does not exist, create it and write headers for the file
