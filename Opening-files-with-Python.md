@@ -22,7 +22,7 @@ with open("asdf.txt", "w") as sample_file:
 ```
 with open("asdf.txt", "r") as sample_file:
     file_contents = sample_file.read()
-    print file_contents
+    print(file_contents)
 ``` 
 
 In the first operation we write("w") a new file called "asdf.txt" with sample contents.
