@@ -1,9 +1,9 @@
-#Environmental Sensor DataLogging using Raspberry Pi
+# Environmental Sensor DataLogging using Raspberry Pi
 Welcome to the Wiki!
 
 This is an aggregation of information for this environmental datalogging project. Contained within are detailed steps for recreation, overviews of various sensors to connect, and tutorials for miscellaneous helpful tools. 
 
-##Setup
+## Setup
 _Instructions for creating a environmental datalogger_ 
 
 Steps begin with basic setup of a Raspberry Pi and continue on to connecting various sensors and writing simple python scripts. 
@@ -12,7 +12,7 @@ Each step is meant to be built upon the previous, so please continue in order fr
 
 The setup introduces the basic model of a datalogger system. Throughout tutorial, you assemble a complete datalogger and learn techniques to add additional sensors. 
 
-##Environmental Sensors
+## Environmental Sensors
 _An aggregation of environmental sensor information_
 
 These sections gather datasheet information for our sensors (datasheets added to the [github directory](https://github.com/bwasmith/Rhew-R-Pi/tree/master/environmental_sensors)) and include connection instructions with each of the sensors.
@@ -21,7 +21,7 @@ Sensors are split up into digital sensors, those which create a digital signal t
 
 This is not meant to be a complete list, and new sensors should be added as they come up. 
 
-##Misc Introductions
+## Misc Introductions
 _Helpful Introductions for the Project and Wiki_ 
 
 The nature of this project is to come from a nontechnical background, and produce a datalogger using emerging technologies. As one would expect, technical knowledge is required to work through the steps. These are  helpful guides to work through the project smoothly.
